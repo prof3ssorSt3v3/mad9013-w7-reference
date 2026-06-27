@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Ensures that the text characters are displayed properly -->
+    <meta charset="UTF-8" />
+
+    <!-- Properly sizes content across different browser window sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      The site title displayed in the browser tab.
+      Also used for Search Engine Optimization (SEO),
+      Google results, and accessibility tools/screen readers.
+    -->
+    <title>Custom Properties | W6 - Custom Properties & Other Tidbits</title>
+
+    <!-- Loads custom supporting CSS stylesheet(s) -->
+    <link rel="stylesheet" href="./css/main.css" />
+
+    <!-- Loads lesson specific CSS stylesheet -->
+    <link rel="stylesheet" href="./css/custom-properties.css" />
+
+    <!-- Loads Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" />
+  </head>
+  <body id="page">
+    <!--
+      Accessibility feature that allows users to
+      quickly skip to key areas on the page.
+    -->
+    <ul class="skip-links">
+      <li>
+        <a class="skip-links__link" href="#nav">Skip to site navigation</a>
+      </li>
+      <li>
+        <a class="skip-links__link" href="#main">Skip to main content</a>
+      </li>
+    </ul>
+
+    <!--
+      Main site header. Features our site logo and navigation.
+    -->
+    <header class="navbar">
+      <div class="container">
+        <strong class="navbar__headline">
+          <a href="/" class="navbar__logo">
+            <span class="navbar__week">Week 6</span>
+            <span class="navbar__title">
+              Custom Properties &amp;&nbsp;Other&nbsp;Tidbits
+            </span>
+          </a>
+        </strong>
+        <button
+          class="navbar__toggle"
+          aria-label="Click to open mobile navigation"
+        >
+          <span class="navbar__tog navbar__tog--top"></span>
+          <span class="navbar__tog navbar__tog--middle"></span>
+          <span class="navbar__tog navbar__tog--bottom"></span>
+        </button>
+        <nav id="nav" class="navbar__nav">
+          <ul class="navbar__list">
+            <li>
+              <a
+                href="./custom-properties.html"
+                class="navbar__link"
+                aria-current="page"
+              >
+                Custom Properties
+              </a>
+            </li>
+            <li>
+              <a href="./position.html" class="navbar__link">Position</a>
+            </li>
+            <li>
+              <a href="./math-functions.html" class="navbar__link">
+                Math Functions
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!--
+      The main contains ALL of the content unique to this page.
+      Every page MUST have exactly one `main` that is a direct child of `body`.
+    -->
+    <main id="main">
+      <header class="banner">
+        <div class="container">
+          <div class="container--text">
+            <h1 class="banner__headline">Custom Properties</h1>
+            <div class="banner__byline">
+              <p>
+                Custom Properties (AKA variables, I will most likely refer to
+                them as variables most of the time), contain a value that can be
+                re-used throughout our stylesheets by using the
+                <code>var()</code> function. They help us to keep values
+                consistent and allow for easier theming and updating of values.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- 
+        ====================================================
+        ============== TUTORIAL CONTENT START ==============
+        ====================================================
+      -->
+
+      <section>
+        <div class="container">
+          <h2>Variables Basics</h2>
+
+          <p class="text-primary">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+            molestias libero quaerat distinctio porro sequi dolores, iste
+            consequatur harum reprehenderit quia inventore ad tempora ducimus
+            voluptatum quos, atque architecto ab.
+          </p>
+          <p class="text-primary color-scheme-alt">
+            Iure molestias libero quaerat distinctio porro sequi dolores, iste
+            consequatur harum reprehenderit quia inventore ad tempora ducimus
+            voluptatum quos, atque architecto ab. Lorem ipsum dolor sit amet
+            consectetur adipisicing elit.
+          </p>
+          <p class="text-secondary">
+            Facere obcaecati, dolorem aut praesentium quaerat quidem quos
+            voluptatem illo accusamus neque esse veritatis soluta illum nisi
+            consequuntur consectetur aspernatur? Sunt illo dolores laboriosam
+            provident numquam cumque tempore quisquam voluptatum!
+          </p>
+          <p class="text-secondary color-scheme-alt">
+            Dolor sequi quod quos sint, numquam nihil cupiditate. Suscipit ullam
+            amet aut at nulla ipsa veritatis laboriosam temporibus soluta
+            aliquam error excepturi atque iste voluptates dolore quo, aperiam
+            sed porro!
+          </p>
+
+          <ul class="card-group">
+            <li>
+              <a class="card" href="#">
+                <div class="card__image">
+                  <img src="/images/fish-green.jpg" alt="A green fish" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  </p>
+                  <span class="btn">Learn More</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="card card--secondary" href="#">
+                <div class="card__image">
+                  <img src="/images/fish-pink.jpg" alt="A pink fish" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  </p>
+                  <span class="btn">Learn More</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="card color-scheme-alt" href="#">
+                <div class="card__image">
+                  <img src="/images/fish-orange.jpg" alt="A orange fish" />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__title">Card Title</h3>
+                  <p class="card__text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  </p>
+                  <span class="btn">Learn More</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 
+        ====================================================
+        =============== TUTORIAL CONTENT END ===============
+        ====================================================
+      -->
+    </main>
+
+    <!--
+      Site footer. Contains site logo and legal info.
+      
+      Could also contain other concluding information such
+      as repeating the navigation, contact info, and more.
+    -->
+    <footer class="footer">
+      <div class="container container--grid">
+        <div class="footer__column">
+          <a href="/" class="footer__logo">
+            <span class="footer__week">Week 6</span>
+            <span class="footer__title">
+              Custom Properties &amp;&nbsp;Other&nbsp;Tidbits
+            </span>
+          </a>
+        </div>
+
+        <div class="footer__column footer__column--legal">
+          <small>
+            Created for
+            <a href="https://mad9013.github.io/f2024/">MAD9013 course</a> and
+            free for any use.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessibility feature: return to top button -->
+    <a href="#page" class="to-top">To Top</a>
+
+    <!--
+      Adds a layer when the mobile navigation is open that
+      allows users to click to the side and auto close the nav
+    -->
+    <div class="click-to-close"></div>
+
+    <!-- Loads custom JavaScript file -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>
